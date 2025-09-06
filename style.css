@@ -1,0 +1,95 @@
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap');
+
+.bg-container {
+    background-color: #1b1b1b;
+    height: 150vh;
+    width: 100vw;
+}
+
+h2 {
+    font-family: "Bree Serif";
+    color: white;
+    padding-top: 20px;
+    padding-left: 10px;
+}
+
+.card {
+    width: 65vh;
+    height: 40vh;
+    background-color: #e6f6ff;
+    border-radius: 10px;
+    margin-top: 30px;
+}
+
+.heading {
+    font-family: "Bree Serif";
+    color: #183b5b;
+    padding-top: 20px;
+    padding-left: 10px;
+}
+
+.space {
+    margin-left: 10px;
+}
+
+.descrip {
+    color: #06070d;
+    font-size: 13px;
+    padding-left: 10px;
+    font-family: "Bree Serif";
+    font-weight: 200;
+}
+.author{
+    color:#183b5b;
+}
+p {
+    color:#e4e7eb;
+    font-size: 13px;
+    padding-left: 10px;
+    font-family: "Bree Serif";
+    font-weight: 200;
+    margin-left:10px;
+    padding-top:20px;
+}
+
+h3 {
+    font-family: "Bree Serif";
+    color: white;
+    padding-top: 20px;
+    padding-left: 10px;
+}
+
+.image {
+    width: 100px;
+    height: 150px;
+    padding-left: 10px;
+}
+
+.sub-heading {
+    font-family: "Bree Serif";
+    color: white;
+    padding-top: 20px;
+    padding-left: 10px;
+    padding-top: 0px;
+}
+
+.button {
+    height: 35px;
+    width: 100px;
+    text-align: center;
+    margin-left:50px;
+    margin-top:2px;
+}
+
+.description {
+    color: #9aa5b1;
+    font-size: 13px;
+    padding-left: 10px;
+    font-family: "Bree Serif";
+    font-weight: 200;
+}
+.mainimage{
+    width:250px;
+    height:400px;
+    margin-top:50px;
+}

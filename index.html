@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" integrity="sha384-JcKb8q3iqJ61gNV9KGb8thSsNjpSL0n8PARn9HuZOnIxN0hoP+VmmDGMN5t9UJ0Z" crossorigin="anonymous">
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js" integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN" crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js" integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8shuf57BaghqFfPlYxofvL8/KUEfYiJOMMV+rV" crossorigin="anonymous"></script>
+    <title>BookStore</title>
+</head>
+
+<body>
+    <div id="sectionMainPage">
+        <div class="bg-container">
+            <div class="container">
+                <h2>Popular Book</h2>
+                <div class="card d-flex flex-row">
+                    <img src="https://covers.openlibrary.org/b/id/15093156-L.jpg" />
+                    <div class="space">
+                        <h5 class="heading">Wings of Fire</h5>
+                        <p class="descrip">An Autobiography of<br />Abdul Kalam</p>
+                        <p class="author">by Arun Tiwari</p>
+                        <button class="btn btn-primary ml-2 button"onclick="display('sectionWings')">Read now</button>
+                    </div>
+                </div>
+
+                <h3>Recommended Books</h3>
+                <div class="d-flex flex-row">
+                    <img src="https://m.media-amazon.com/images/I/817rULKpf7L._UF1000,1000_QL80_.jpg" class="image" />
+                    <div class="space">
+                        <h6 class="sub-heading">The 3 mistakes of my life</h6>
+                        <p class="description">Indian author<br />by Chetan Bhagat</p>
+                        <button class="btn btn-primary button ml-2 mt-3" onclick="display('sectionMistake')">Read now</button>
+                    </div>
+                </div>
+
+                <div class="d-flex flex-row mt-3">
+                    <img src="https://m.media-amazon.com/images/I/81q77Q39nEL._UF894,1000_QL80_.jpg" class="image" />
+                    <div class="space">
+                        <h6 class="sub-heading">Harry Potter</h6>
+                        <p class="description">and the Sorcerer's Stone<br />by J.K.Rowling</p>
+                        <button class="btn btn-primary button ml-2 mt-3" onclick="display('sectionHarry')">Read now</button>
+                    </div>
+                </div>
+
+
+            </div>
+        </div>
+    </div>
+
+    <div id="sectionWings">
+        <div class="bg-container">
+            <div class="container">
+                <div class="text-center">
+                    <img src="https://covers.openlibrary.org/b/id/15093156-L.jpg" class="mainimage"/>
+                    <h2>Wings of Fire</h2>
+                    <p class="description">by Arun Tiwari</p>
+                </div>
+                <p>Every common man who by his sheer grit and hard work achieves success should share his story with the rest for they may find inspiration and strength to go on, in his story. The 'Wings of Fire' is one such autobiography by visionary scientist Dr. APJ Abdul Kalam, who from very humble beginnings rose to be the President of India. The book is full of insights, personal moments and life experiences of Dr. Kalam. It gives us an understanding on his journey of success.</p>
+                <div class="d-flex flex-row pl-3">
+                    <button class="btn btn-warning button" onclick="display('sectionMainPage')">Back</button>
+                    <button class="btn btn-primary button">Buy Now</button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    
+    <div id="sectionMistake">
+        <div class="bg-container">
+            <div class="container">
+                <div class="text-center">
+                    <img src="https://m.media-amazon.com/images/I/817rULKpf7L._UF1000,1000_QL80_.jpg" class="mainimage"/>
+                    <h2>The 3 mistakes of my life</h2>
+                    <p class="description">by Chetan Bhagat</p>
+                </div>
+                <p>
+The 3 Mistakes of my life is the third novel written by eminent Indian Author Chetan Bhagat. Based on cricket, business and religion, the novel is set against the backdrop of beautiful city Ahmedabad. Revolving around three young Indian boys Omi, Ishaan and Govind, the book goes on to narrate how the three are trying their best to make ends meet in the city. Based on real events, the book starts with a dramatic twist, where Bhagat is reading an e-mail sent by some young person Govind.</p>
+                <div class="d-flex flex-row pl-3">
+                    <button class="btn btn-warning button" onclick="display('sectionMainPage')">Back</button>
+                    <button class="btn btn-primary button">Buy Now</button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    
+    <div id="sectionHarry">
+        <div class="bg-container">
+            <div class="container">
+                <div class="text-center">
+                    <img src="https://m.media-amazon.com/images/I/81q77Q39nEL._UF894,1000_QL80_.jpg" class="mainimage"/>
+                    <h2>Harry Potter</h2>
+                    <p class="description">by J.K.Rowling</p>
+                </div>
+                <p>
+Harry Potter’s life is miserable. His parents are dead and he’s stuck with his heartless relatives, who force him to live in a tiny closet under the stairs. But his fortune changes when he receives a letter that tells him the truth about himself: he’s a wizard. A mysterious visitor rescues him from his relatives and takes him to his new home, Hogwarts School of Witchcraft and Wizardry. After a lifetime of bottling up his magical powers, Harry finally feels like a normal kid.</p>
+                <div class="d-flex flex-row pl-3">
+                    <button class="btn btn-warning button" onclick="display('sectionMainPage')">Back</button>
+                    <button class="btn btn-primary button">Buy Now</button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <script type="text/javascript" src="https://new-assets.ccbp.in/frontend/content/static-ccbp-ui-kit/static-ccbp-ui-kit.js"></script>
+</body>
+
+</html>
